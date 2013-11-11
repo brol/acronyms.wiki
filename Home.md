@@ -2,7 +2,7 @@
 
 Ce plugin pour Dotclear 2 permet d'ajouter, modifier, supprimer les acronymes qui sont automatiquement reconnus par la syntaxe wiki.
 
-Les acronymes sont stockés dans le fichier /public/acronyms/nomdublog.txt. Soit un fichier par blog.
+Les acronymes sont stockés dans le fichier /public/acronyms/IDdublog.txt. Soit un fichier par blog.
 
 Si on le souhaite, on peut afficher la liste des acronymes sur une page côté public accessible par un widget. 
 
