@@ -12,4 +12,4 @@ Une fois le plugin installé, les réglages se font dans la page de configuratio
 
 Les acronymes sont gérés en fonction des permissions utilisateurs définies par l'administrateur.
 
-![Page de configuration du plugin acronyms](http://brol.info/public/images/git/acronyms.jpg)
+![Page de configuration du plugin acronyms](https://media.dotaddict.org/pda/dc2/acronyms/acronyms.jpg)
